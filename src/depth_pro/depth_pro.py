@@ -281,7 +281,8 @@ class DepthPro(nn.Module):
         canonical_inverse_depth, fov_deg = self.forward(x)
         if f_px is None:
             f_px = 0.5 * W / torch.tan(0.5 * torch.deg2rad(fov_deg.to(torch.float)))
-        
+        else:
+            f_px = torch.as_tensor(f_px, dtype=torch.float32)
         inverse_depth = canonical_inverse_depth * (W / f_px)
         f_px = f_px.squeeze()
 
