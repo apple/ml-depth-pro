@@ -7,7 +7,7 @@ dependencies = [
     "torch",
     "torchvision",
     "timm",
-    "numpy<2",
+    "numpy",
     "pillow_heif",
     "matplotlib",
 ]
@@ -20,7 +20,7 @@ Homepage = "https://github.com/apple/ml-depth-pro"
 Repository = "https://github.com/apple/ml-depth-pro"
 
 [build-system]
-requires = ["setuptools", "setuptools-scm"]
+requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
